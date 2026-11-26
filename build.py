@@ -4,10 +4,10 @@
 import re, html, pathlib, datetime, shutil
 
 # ======== НАСТРОЙКИ САЙТА (меняй здесь) ========
-NAME     = "MyCraft"
-TAGLINE  = "Спокойный выживач для своих. Без донатных преимуществ."
+NAME     = "SmoothSMP"
+TAGLINE  = "test"
 IP       = "play.mycraft.net"
-VERSION  = "Java 1.21"
+VERSION  = "Java 1.21.11"
 DISCORD  = "https://discord.gg/xxxxxx"
 # ===============================================
 
